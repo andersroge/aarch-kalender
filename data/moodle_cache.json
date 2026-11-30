@@ -97,13 +97,6 @@
   "studium_generale": false,
   "unit": false
  },
- "16217@moodle.aarch.dk": {
-  "afslutning": "",
-  "slut": "2026-11-25T10:00:00+00:00",
-  "start": "2026-11-25T08:00:00+00:00",
-  "studium_generale": false,
-  "unit": false
- },
  "16219@moodle.aarch.dk": {
   "afslutning": "",
   "slut": "2026-12-02T10:00:00+00:00",
@@ -493,6 +486,13 @@
   "afslutning": "",
   "slut": "2026-12-11T10:30:00+00:00",
   "start": "2026-12-11T09:45:00+00:00",
+  "studium_generale": false,
+  "unit": false
+ },
+ "17465@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2026-12-17T16:00:00+00:00",
+  "start": "2026-12-17T08:00:00+00:00",
   "studium_generale": false,
   "unit": false
  }

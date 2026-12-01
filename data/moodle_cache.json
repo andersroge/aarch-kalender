@@ -495,5 +495,40 @@
   "start": "2026-12-17T08:00:00+00:00",
   "studium_generale": false,
   "unit": false
+ },
+ "17472@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2027-01-15T17:00:00+00:00",
+  "start": "2027-01-13T07:00:00+00:00",
+  "studium_generale": false,
+  "unit": false
+ },
+ "17473@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2027-01-25T11:00:00+00:00",
+  "start": "2027-01-25T09:00:00+00:00",
+  "studium_generale": false,
+  "unit": false
+ },
+ "17474@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2027-01-26T15:00:00+00:00",
+  "start": "2027-01-26T08:00:00+00:00",
+  "studium_generale": false,
+  "unit": false
+ },
+ "17475@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2027-01-29T16:00:00+00:00",
+  "start": "2027-01-27T08:00:00+00:00",
+  "studium_generale": false,
+  "unit": false
+ },
+ "17476@moodle.aarch.dk": {
+  "afslutning": "",
+  "slut": "2027-02-01T08:45:00+00:00",
+  "start": "2027-02-01T08:00:00+00:00",
+  "studium_generale": false,
+  "unit": false
  }
 }
